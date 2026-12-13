@@ -1,0 +1,7 @@
+{
+  "name": "dr-samar-nafady",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/prepare-production.js"
+  }
+}

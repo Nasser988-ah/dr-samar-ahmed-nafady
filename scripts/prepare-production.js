@@ -26,6 +26,7 @@ const rootFiles = [
   'locations.html',
   'robots.txt',
   'sitemap.xml',
+  'google2a240f59b85b8a55.html',
   'og.jpg',
   'favicon.ico'
 ];

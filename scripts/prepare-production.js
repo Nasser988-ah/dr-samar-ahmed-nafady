@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+require('./build-english')();
 
 const root = process.cwd();
 const out = path.join(root, 'public');
@@ -24,6 +25,8 @@ const rootFiles = [
   'natural-childbirth.html',
   'laparoscopy.html',
   'locations.html',
+  'pregnancy-follow-up.html',
+  'ivf-icsi.html',
   'robots.txt',
   'sitemap.xml',
   'google2a240f59b85b8a55.html',
@@ -56,7 +59,7 @@ function publishDir(rel) {
 }
 
 for (const file of rootFiles) publish(file);
-for (const dir of ['css', 'js', 'assets']) publishDir(dir);
+for (const dir of ['css', 'js', 'assets', 'en']) publishDir(dir);
 
 if (origin) console.log('Published public/ for', origin);
 else console.log('Published public/ without a live URL. Vercel fills the address during deploy.');

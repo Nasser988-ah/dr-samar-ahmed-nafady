@@ -86,6 +86,52 @@ const translations = {
     'natural.a2': 'لا. الدعم يعني المتابعة وشرح الخيارات. القرار الطبي يراعي السلامة، ولا توجد نتيجة مضمونة.',
     'natural.q3': 'كيف يتم الحجز؟',
     'natural.a3': 'الحجز يتم عبر مساعدة الحجز، ويمكن التواصل أيضًا عبر واتساب على 01064164494. الطلب ليس تأكيدًا للموعد. العيادات في الشروق ومدينتي وبدر والتجمع. ساعات استقبال الحجز من 1 ظهرًا حتى 9 مساءً، ما عدا الجمعة، وهي غير مواعيد الكشف.',
+    'pregnancy.short': 'متابعة الحمل',
+    'pregnancy.pageEyebrow': 'رعاية الحمل',
+    'pregnancy.pageTitle': 'متابعة الحمل',
+    'pregnancy.pageIntro': 'متابعة الحمل مع الأستاذة الدكتورة سمر أحمد نفادي تشمل الزيارات من الأشهر الأولى وحتى ما بعد الولادة، بما في ذلك الحمل الذي يحتاج متابعة أقرب، والسونار، والتثقيف للرضاعة. الخطة تُبنى بعد التقييم. هذه الصفحة لا تشخص حالتك ولا تعد بنتيجة.',
+    'pregnancy.whyEyebrow': 'ما الذي يحدث في المتابعة',
+    'pregnancy.whyTitle': 'زيارات تُرتب حسب حملك',
+    'pregnancy.body1': 'المتابعة المنشورة في العيادة تشمل الثلث الأول، والزيارات الدورية، والشهر الأخير، والحمل عالي الخطورة عند الحاجة، والسونار رباعي وخماسي الأبعاد، ومتابعة ما بعد الولادة، ودعم الرضاعة الطبيعية.',
+    'pregnancy.body2': 'ليس كل حمل يحتاج نفس عدد الزيارات. إذا ظهر نزيف أو ألم شديد أو حركة جنين أقل مما اعتدتِ عليه، لا تنتظري الموعد التالي. هذا تنبيه عام وليس تشخيصًا.',
+    'pregnancy.p1': 'تقييم في أول زيارة',
+    'pregnancy.p2': 'خطة متابعة تُشرح لك',
+    'pregnancy.p3': 'لا نتيجة مضمونة مسبقًا',
+    'pregnancy.faqTitle': 'قبل الحجز',
+    'pregnancy.coverTitle': 'أسئلة شائعة عن متابعة الحمل',
+    'pregnancy.c1': 'متى تبدئين المتابعة بعد تأكيد الحمل',
+    'pregnancy.c2': 'ماذا يُراجع في الزيارة، بما يناسب حملك',
+    'pregnancy.c3': 'متى تُذكر الولادة الطبيعية كخيار، ومتى لا تُناسب',
+    'pregnancy.c4': 'الحجز في الشروق أو مدينتي أو بدر أو التجمع، والطلب ليس تأكيدًا',
+    'pregnancy.q1': 'متى يُفضَّل البدء في متابعة الحمل؟',
+    'pregnancy.a1': 'بعد تأكيد الحمل، حتى تُرتب الزيارات مبكرًا. احجزي أبكر إذا نصحك طبيب بذلك، أو إذا كان حملك سابقًا قد احتاج متابعة أقرب.',
+    'pregnancy.q2': 'هل المتابعة نفسها لكل السيدات؟',
+    'pregnancy.a2': 'لا. بعض حالات الحمل تحتاج زيارات أقرب، ومنها ما يُوصف بالحمل عالي الخطورة. القرار يأتي بعد التقييم، لا من هذه الصفحة.',
+    'pregnancy.q3': 'كيف يتم الحجز؟',
+    'pregnancy.a3': 'الحجز يتم عبر مساعدة الحجز، ويمكن التواصل أيضًا عبر واتساب على 01064164494. الطلب ليس تأكيدًا للموعد. ساعات استقبال الحجز من 1 ظهرًا حتى 9 مساءً، ما عدا الجمعة، وهي غير مواعيد الكشف داخل العيادات.',
+    'ivf.short': 'الحقن المجهري',
+    'ivf.pageEyebrow': 'تأخر الإنجاب',
+    'ivf.pageTitle': 'الحقن المجهري وأطفال الأنابيب',
+    'ivf.pageIntro': 'رعاية تأخر الإنجاب مع الأستاذة الدكتورة سمر أحمد نفادي تبدأ بتقييم الزوجين، وقد تشمل متابعة التبويض أو الحقن المجهري أو أطفال الأنابيب. لا تُختار طريقة واحدة قبل الفحوصات، وهذه الصفحة لا تضمن حملًا.',
+    'ivf.whyEyebrow': 'الفرق باختصار',
+    'ivf.whyTitle': 'ما الفرق بين الحقن المجهري وأطفال الأنابيب؟',
+    'ivf.body1': 'أطفال الأنابيب تعني أن البويضة تُلقَّح بالحيوانات المنوية في المختبر. الحقن المجهري يعني إدخال حيوان منوي واحد إلى داخل البويضة. أيهما أنسب يُناقش بعد التقييم، وليس قبل أن تُفهم الحالة.',
+    'ivf.body2': 'إرشاد شائع في الطب هو طلب التقييم بعد 12 شهرًا من المحاولة لمن دون 35 عامًا، وبعد 6 أشهر لمن بلغت 35 أو أكثر، أو أبكر إذا وُجدت مشكلة معروفة. هذا ليس تشخيصًا، وليس قاعدة علاج خاصة بالعيادة.',
+    'ivf.p1': 'تقييم للزوجين',
+    'ivf.p2': 'شرح الخيارات بعد الفحص',
+    'ivf.p3': 'لا حمل مضمون',
+    'ivf.faqTitle': 'قبل الحجز',
+    'ivf.coverTitle': 'أسئلة شائعة عن تأخر الإنجاب',
+    'ivf.c1': 'التقييم الأولي وما الذي يُطلب عادة من الزوجين',
+    'ivf.c2': 'متابعة التبويض عندما تكون مناسبة',
+    'ivf.c3': 'متى يُطرح الحقن المجهري أو أطفال الأنابيب',
+    'ivf.c4': 'الحجز للاستشارة، والطلب ليس بدء علاج ولا تأكيد موعد',
+    'ivf.q1': 'هل الحقن المجهري أفضل من أطفال الأنابيب؟',
+    'ivf.a1': 'ليس دائمًا. كل طريقة لها موضع بعد الفحوصات. الصفحة لا تختار علاجًا لك.',
+    'ivf.q2': 'هل يمكن ضمان الحمل؟',
+    'ivf.a2': 'لا. لا توجد نتيجة مضمونة، ولا تُعرض نسب نجاح على هذا الموقع.',
+    'ivf.q3': 'كيف يتم الحجز؟',
+    'ivf.a3': 'الحجز يتم عبر مساعدة الحجز، ويمكن التواصل أيضًا عبر واتساب على 01064164494. الطلب ليس تأكيدًا للموعد ولا بدءًا للعلاج. ساعات استقبال الحجز من 1 ظهرًا حتى 9 مساءً، ما عدا الجمعة.',
     'natural.asideTitle': 'اطلبي استشارة متابعة الحمل',
     'natural.asideText': 'الحجز عبر مساعدة الحجز، ويمكن التواصل أيضًا عبر واتساب. هذا طلب تواصل، وليس موعدًا مؤكدًا.',
     'natural.body1': 'الولادة الطبيعية خيار قد يكون مناسبًا لبعض السيدات بعد التقييم الطبي، ومراعاة ظروف الحمل وصحة الأم والجنين. الهدف هو أن تحصلي على معلومات واضحة ورعاية مناسبة لحالتك.',
@@ -309,6 +355,52 @@ const translations = {
     'natural.a2': 'No. Support means follow-up and an explanation of the options. The medical decision considers safety, and no outcome is guaranteed.',
     'natural.q3': 'How does booking work?',
     'natural.a3': 'Booking is through the booking assistant, and you can also contact the clinic on WhatsApp at 01064164494. The request is not a confirmed appointment. Clinics are in El Shorouk, Madinaty, Badr and Tagamoa. Booking is received daily from 1:00 PM to 9:00 PM, except Friday. Those hours are not the consultation times.',
+    'pregnancy.short': 'Pregnancy follow-up',
+    'pregnancy.pageEyebrow': 'Pregnancy care',
+    'pregnancy.pageTitle': 'Pregnancy follow-up',
+    'pregnancy.pageIntro': 'Pregnancy follow-up with Professor Dr. Samar Ahmed Nafady covers visits from the early months through after birth, including pregnancies that need closer care, ultrasound, and breastfeeding guidance. The plan is made after an assessment. This page does not diagnose you and does not promise an outcome.',
+    'pregnancy.whyEyebrow': 'What follow-up includes',
+    'pregnancy.whyTitle': 'Visits arranged around your pregnancy',
+    'pregnancy.body1': 'The published pregnancy service includes the first trimester, routine visits, the last month, high-risk pregnancy care when needed, 4D and 5D ultrasound, postpartum follow-up, and breastfeeding support.',
+    'pregnancy.body2': 'Not every pregnancy needs the same number of visits. If you have bleeding, severe pain, or less fetal movement than you are used to, do not wait for the next appointment. This is general guidance, not a diagnosis.',
+    'pregnancy.p1': 'An assessment at the first visit',
+    'pregnancy.p2': 'A follow-up plan explained to you',
+    'pregnancy.p3': 'No outcome promised in advance',
+    'pregnancy.faqTitle': 'Before you book',
+    'pregnancy.coverTitle': 'Common questions about pregnancy follow-up',
+    'pregnancy.c1': 'When to start visits after a pregnancy is confirmed',
+    'pregnancy.c2': 'What is reviewed at a visit, for your pregnancy',
+    'pregnancy.c3': 'When natural childbirth is discussed, and when it is not suitable',
+    'pregnancy.c4': 'Booking in El Shorouk, Madinaty, Badr, or New Cairo. A request is not a confirmation',
+    'pregnancy.q1': 'When should pregnancy follow-up start?',
+    'pregnancy.a1': 'After the pregnancy is confirmed, so visits can be planned early. Book sooner if a doctor has advised it, or if a previous pregnancy needed closer care.',
+    'pregnancy.q2': 'Is follow-up the same for every woman?',
+    'pregnancy.a2': 'No. Some pregnancies need closer visits, including what is called a high-risk pregnancy. That decision comes after an assessment, not from this page.',
+    'pregnancy.q3': 'How do I book?',
+    'pregnancy.a3': 'Book through the booking assistant, or contact the clinic on WhatsApp at 01064164494. The request is not a confirmed appointment. Booking is received from 1:00 PM to 9:00 PM, except Friday. Those hours are not the consultation times.',
+    'ivf.short': 'IVF and ICSI',
+    'ivf.pageEyebrow': 'Infertility care',
+    'ivf.pageTitle': 'IVF and ICSI',
+    'ivf.pageIntro': 'Infertility care with Professor Dr. Samar Ahmed Nafady starts with an assessment of the couple, and may include ovulation follow-up, ICSI, or IVF. One method is not chosen before the tests. This page does not promise a pregnancy.',
+    'ivf.whyEyebrow': 'The difference, briefly',
+    'ivf.whyTitle': 'What is the difference between ICSI and IVF?',
+    'ivf.body1': 'IVF means the egg is fertilized by sperm in the laboratory. ICSI means one sperm is placed inside the egg. Which is more suitable is discussed after the assessment, not before the situation is understood.',
+    'ivf.body2': 'A common medical guide is to seek an assessment after 12 months of trying under age 35, and after 6 months at age 35 or older, or sooner if a known problem already exists. This is not a diagnosis, and it is not a treatment rule special to the clinic.',
+    'ivf.p1': 'An assessment of both partners',
+    'ivf.p2': 'Options explained after the tests',
+    'ivf.p3': 'No pregnancy is guaranteed',
+    'ivf.faqTitle': 'Before you book',
+    'ivf.coverTitle': 'Common questions about delayed conception',
+    'ivf.c1': 'The first assessment, and what is usually asked of both partners',
+    'ivf.c2': 'Ovulation follow-up when it is suitable',
+    'ivf.c3': 'When ICSI or IVF is discussed',
+    'ivf.c4': 'Booking a consultation. The request does not start treatment and does not confirm a time',
+    'ivf.q1': 'Is ICSI better than IVF?',
+    'ivf.a1': 'Not always. Each method has a place after the tests. This page does not choose a treatment for you.',
+    'ivf.q2': 'Can pregnancy be guaranteed?',
+    'ivf.a2': 'No. No outcome is guaranteed, and this website does not publish success rates.',
+    'ivf.q3': 'How do I book?',
+    'ivf.a3': 'Book through the booking assistant, or contact the clinic on WhatsApp at 01064164494. The request is not a confirmed appointment and does not start treatment. Booking is received from 1:00 PM to 9:00 PM, except Friday.',
     'natural.asideTitle': 'Request a pregnancy consultation',
     'natural.asideText': 'Book through the booking assistant, or contact the clinic on WhatsApp. This is a contact request, not a confirmed appointment.',
     'natural.body1': 'Natural childbirth may be appropriate for some women after medical assessment, taking the pregnancy and the health of mother and baby into account. The aim is clear information and care suited to you.',
@@ -450,7 +542,7 @@ const translations = {
 const pageMeta = {
   ar: {
     home: {
-      title: 'د. سمر نفادي | رعاية متكاملة لصحة المرأة',
+      title: 'د. سمر أحمد نفادي | استشاري نساء وتوليد',
       desc: 'الأستاذة الدكتورة سمر أحمد نفادي، استشاري أمراض النساء والتوليد وعلاج تأخر الإنجاب وجراحات المناظير وطب الأجنة. خمس عيادات في الشروق ومدينتي وبدر والتجمع.'
     },
     about: {
@@ -458,8 +550,16 @@ const pageMeta = {
       desc: 'السيرة الأكاديمية للدكتورة سمر أحمد نفادي: بكالوريوس قصر العيني، ماجستير عين شمس، والزمالة المصرية في أمراض النساء والتوليد.'
     },
     services: {
-      title: 'الخدمات الطبية | د. سمر نفادي',
+      title: 'متابعة الحمل وتأخر الإنجاب | د. سمر نفادي',
       desc: 'متابعة الحمل، أمراض النساء، تأخر الإنجاب والحقن المجهري، المناظير، تجميل النساء وصحة المرأة مع الدكتورة سمر نفادي.'
+    },
+    pregnancy: {
+      title: 'متابعة الحمل | د. سمر أحمد نفادي',
+      desc: 'متابعة الحمل من الأشهر الأولى حتى ما بعد الولادة مع الدكتورة سمر نفادي، بما في ذلك الحمل الذي يحتاج متابعة أقرب. الخطة بعد التقييم، بلا وعد بنتيجة. للحجز في الشروق ومدينتي وبدر والتجمع.'
+    },
+    ivf: {
+      title: 'الحقن المجهري وأطفال الأنابيب | د. سمر نفادي',
+      desc: 'تقييم تأخر الإنجاب، ومتابعة التبويض، والحقن المجهري وأطفال الأنابيب مع الدكتورة سمر نفادي. لا تُختار طريقة قبل الفحص، ولا يُضمن حمل. للحجز في الشروق ومدينتي وبدر والتجمع.'
     },
     natural: {
       title: 'دعم الولادة الطبيعية | د. سمر نفادي — الشروق، مدينتي، بدر، التجمع',
@@ -476,7 +576,7 @@ const pageMeta = {
   },
   en: {
     home: {
-      title: 'Dr. Samar Nafady | Women’s Health Consultant',
+      title: 'Dr. Samar Ahmed Nafady | Obstetrics and Gynecology',
       desc: 'Professor Dr. Samar Ahmed Nafady, consultant in obstetrics and gynecology, infertility and IVF, laparoscopic surgery and fetal medicine. Five clinics in El Shorouk, Madinaty, Badr and New Cairo.'
     },
     about: {
@@ -484,8 +584,16 @@ const pageMeta = {
       desc: 'The academic path of Professor Dr. Samar Ahmed Nafady: Kasr Al Ainy, Ain Shams University, and the Egyptian Fellowship in Obstetrics and Gynecology.'
     },
     services: {
-      title: 'Medical Services | Dr. Samar Nafady',
+      title: 'Pregnancy, Infertility and IVF | Dr. Samar Nafady',
       desc: 'Pregnancy care, gynecology, infertility and IVF, laparoscopy, female cosmetic gynecology and women’s health with Dr. Samar Nafady.'
+    },
+    pregnancy: {
+      title: 'Pregnancy Follow-up | Dr. Samar Ahmed Nafady',
+      desc: 'Pregnancy follow-up from the early months through after birth with Dr. Samar Nafady, including care that needs closer visits. The plan follows an assessment. No outcome is promised. Clinics in El Shorouk, Madinaty, Badr and New Cairo.'
+    },
+    ivf: {
+      title: 'IVF and ICSI | Dr. Samar Nafady',
+      desc: 'Infertility assessment, ovulation follow-up, IVF and ICSI with Dr. Samar Nafady. A method is not chosen before the tests, and pregnancy is not guaranteed. Clinics in El Shorouk, Madinaty, Badr and New Cairo.'
     },
     natural: {
       title: 'Natural Childbirth Support | Dr. Samar Nafady — El Shorouk, Madinaty, Badr, Tagamoa',
@@ -544,6 +652,7 @@ const clinics = [
     hours: { ar: '7:00 مساءً – 12:00 منتصف الليل', en: '7:00 PM – 12:00 AM' },
     fee: { ar: '700 جنيه', en: '700 EGP' },
     map: 'https://maps.app.goo.gl/mDpMTuVNod6Ja5hB6?g_st=ic',
+    schemaHours: [{ days: ['Saturday', 'Tuesday', 'Thursday'], opens: '19:00', closes: '00:00' }],
     special: {
       ar: 'مواعيد صباحية خاصة يوم السبت من الساعة 12 ظهرًا، مرتين شهريًا. يرجى التواصل لتأكيد الموعد المتاح.',
       en: 'Special morning appointments on Saturday from 12:00 PM, twice a month. Please contact the clinic to confirm the available date.'
@@ -560,7 +669,8 @@ const clinics = [
     days: { ar: 'الأحد، الأربعاء، الخميس', en: 'Sunday, Wednesday, Thursday' },
     hours: { ar: '4:00 مساءً – 6:00 مساءً', en: '4:00 PM – 6:00 PM' },
     fee: { ar: '850 جنيه', en: '850 EGP' },
-    map: 'https://maps.app.goo.gl/ULmrqh4VbudCFSZw9?g_st=ic'
+    map: 'https://maps.app.goo.gl/ULmrqh4VbudCFSZw9?g_st=ic',
+    schemaHours: [{ days: ['Sunday', 'Wednesday', 'Thursday'], opens: '16:00', closes: '18:00' }]
   },
   {
     id: 'madinaty-east',
@@ -573,7 +683,8 @@ const clinics = [
     days: { ar: 'السبت', en: 'Saturday' },
     hours: { ar: '4:00 مساءً – 6:00 مساءً', en: '4:00 PM – 6:00 PM' },
     fee: { ar: '850 جنيه', en: '850 EGP' },
-    map: 'https://maps.app.goo.gl/RsyjHVPA8uFSaQiCA?g_st=ic'
+    map: 'https://maps.app.goo.gl/RsyjHVPA8uFSaQiCA?g_st=ic',
+    schemaHours: [{ days: ['Saturday'], opens: '16:00', closes: '18:00' }]
   },
   {
     id: 'badr',
@@ -587,6 +698,7 @@ const clinics = [
     hours: { ar: '9:00 مساءً – 1:00 صباحًا (اليوم التالي)', en: '9:00 PM – 1:00 AM (next day)' },
     fee: { ar: '500 جنيه', en: '500 EGP' },
     map: 'https://maps.app.goo.gl/y8UA9pmDuM9VksWb7?g_st=aw',
+    schemaHours: [{ days: ['Sunday', 'Wednesday'], opens: '21:00', closes: '01:00' }],
     special: {
       ar: 'مواعيد صباحية خاصة يوم الخميس من الساعة 12 ظهرًا، مرتين شهريًا. يرجى التواصل لتأكيد الموعد المتاح.',
       en: 'Special morning appointments on Thursday from 12:00 PM, twice a month. Please contact the clinic to confirm the available date.'
@@ -603,7 +715,8 @@ const clinics = [
     days: { ar: 'الثلاثاء، الخميس', en: 'Tuesday and Thursday' },
     hours: { ar: '4:00 مساءً – 6:00 مساءً', en: '4:00 PM – 6:00 PM' },
     fee: { ar: '850 جنيه', en: '850 EGP' },
-    map: 'https://maps.app.goo.gl/agxfdzAWebHb9KaFA'
+    map: 'https://maps.app.goo.gl/agxfdzAWebHb9KaFA',
+    schemaHours: [{ days: ['Tuesday', 'Thursday'], opens: '16:00', closes: '18:00' }]
   }
 ];
 
@@ -612,8 +725,15 @@ const branches = {
   en: clinics.map((clinic) => [clinic.id, `${clinic.area.en} — ${clinic.name.en}`])
 };
 
-let lang = 'ar';
-try { lang = localStorage.getItem('samar-language') || 'ar'; } catch (error) { lang = 'ar'; }
+let lang = (typeof location !== 'undefined' && /\/en\//.test(location.pathname)) ? 'en' : 'ar';
+
+function counterpartPath() {
+  const path = location.pathname;
+  if (path.indexOf('/en/') !== -1) return path.replace('/en/', '/');
+  if (path.endsWith('/')) return path + 'en/';
+  const cut = path.lastIndexOf('/');
+  return path.slice(0, cut + 1) + 'en/' + path.slice(cut + 1);
+}
 let booking = { service: null, branch: null };
 let lastFocus = null;
 let bookingKeyHandler = null;
@@ -894,8 +1014,7 @@ function injectSchema() {
     image: '__SITE_ORIGIN__/og.jpg?v=2',
     telephone: '+201064164494',
     sameAs: [
-      'https://www.instagram.com/dr_samar_nafady/',
-      'https://www.facebook.com/share/192tnfrD9v/?mibextid=wwXIfr'
+      'https://www.instagram.com/dr_samar_nafady/'
     ],
     availableService: [
       { '@type': 'MedicalTherapy', name: 'Natural Childbirth Support' },
@@ -906,14 +1025,21 @@ function injectSchema() {
     location: clinics.map((clinic) => ({
       '@type': 'MedicalClinic',
       name: `Dr. Samar Nafady — ${clinic.area.en} — ${clinic.name.en}`,
-      url: clinic.map,
+      url: `__SITE_ORIGIN__/locations.html#${clinic.id}`,
+      hasMap: clinic.map,
       telephone: '+201064164494',
       address: {
         '@type': 'PostalAddress',
         streetAddress: clinic.address.en,
         addressLocality: clinic.area.en,
         addressCountry: 'EG'
-      }
+      },
+      openingHoursSpecification: (clinic.schemaHours || []).flatMap((block) => block.days.map((day) => ({
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: day,
+        opens: block.opens,
+        closes: block.closes
+      })))
     }))
   };
   const script = document.createElement('script');
@@ -937,9 +1063,8 @@ function init() {
   });
   document.querySelectorAll('[data-lang-toggle]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      lang = lang === 'ar' ? 'en' : 'ar';
-      localStorage.setItem('samar-language', lang);
-      location.reload();
+      try { localStorage.setItem('samar-language', lang === 'ar' ? 'en' : 'ar'); } catch (error) {}
+      location.href = counterpartPath();
     });
   });
   document.querySelectorAll('button[data-booking-open]').forEach((btn) => {

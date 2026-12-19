@@ -129,6 +129,22 @@ a.button{display:inline-flex;align-items:center;justify-content:center;text-alig
   .identity-panel,.identity-panel.large{width:100%;max-width:420px;border-radius:110px 110px 16px 16px}
 }
 .desktop-nav{gap:22px}
+.hero-doctor{min-height:0;align-items:center;padding-top:48px;padding-bottom:72px}
+.hero-doctor h1{font-size:clamp(38px,4.6vw,64px);letter-spacing:-.04em}
+.hero-portrait{height:auto;width:min(100%,460px);aspect-ratio:3/4;justify-self:center;background:#f3e6dc}
+.hero-portrait img{object-fit:cover;object-position:center 16%}
+@media(max-width:900px){
+  .hero-doctor{padding-top:28px;padding-bottom:48px;gap:28px}
+  .hero-portrait{order:-1;width:min(100%,420px);height:auto;margin:0 auto}
+}
+@media(max-width:640px){
+  .hero-doctor{padding-top:16px;padding-bottom:36px;gap:18px}
+  .hero-doctor h1{font-size:34px;margin-bottom:12px}
+  .hero-doctor .eyebrow{margin-bottom:10px}
+  .hero-doctor .hero-text{line-height:1.85}
+  .hero-portrait{width:min(100%,250px);height:268px;aspect-ratio:auto;margin:0 auto;border-radius:110px 110px 16px 16px}
+  .hero-portrait img{object-position:center 12%}
+}
 .cert-hero{padding-bottom:42px}
 .cert-about-link{margin:28px 0 0}
 .cert-filters{display:flex;flex-wrap:wrap;gap:8px;padding-top:28px}

@@ -2,6 +2,7 @@ const translations = {
   ar: {
     'nav.home': 'الرئيسية',
     'nav.about': 'عن الدكتورة',
+    'nav.certificates': 'الشهادات',
     'nav.services': 'الخدمات',
     'nav.locations': 'العيادات',
     'nav.lap': 'المناظير',
@@ -267,10 +268,69 @@ const translations = {
     'booking.whatsapp': 'فتح واتساب',
     'booking.needService': 'اختاري خدمة للمتابعة.',
     'booking.needBranch': 'اختاري فرعًا للمتابعة.',
+    'certs.eyebrow': 'الشهادات',
+    'certs.title': 'المؤهلات<br><em>والشهادات</em>',
+    'certs.intro': 'شهادات التخرج والزمالة، ودورات التدريب، والمؤتمرات. يمكن فتح أي شهادة لعرضها بملء الشاشة.',
+    'certs.all': 'الكل',
+    'certs.academic': 'المؤهلات',
+    'certs.course': 'الدورات',
+    'certs.conference': 'المؤتمرات',
+    'certs.zoom': 'تكبير',
+    'certs.zoomOut': 'تصغير',
+    'certs.fullscreen': 'ملء الشاشة',
+    'certs.exitFullscreen': 'إنهاء ملء الشاشة',
+    'certs.viewAll': 'عرض الشهادات',
+    'certs.t01': 'شهادة بكالوريوس الطب والجراحة — كلية الطب، جامعة القاهرة',
+    'certs.t02': 'كشف درجات بكالوريوس الطب والجراحة — كلية الطب، جامعة القاهرة',
+    'certs.t03': 'الزمالة المصرية في أمراض النساء والتوليد',
+    'certs.t04': 'شهادة حضور دورة مناظير النساء والتوليد — مستشفى الشروق العام',
+    'certs.t05': 'شهادة خبرة — مستشفى الشروق العام',
+    'certs.t06': 'شهادة تقدير — مستشفى الشروق العام',
+    'certs.t07': 'مهارات التواصل — المعهد القومي للتدريب، 2009',
+    'certs.t08': 'أساسيات أمراض النساء والتوليد — المعهد القومي للتدريب، 2009',
+    'certs.t09': 'دورة متوسطة في أمراض النساء والتوليد — المعهد القومي للتدريب، 2010',
+    'certs.t10': 'الموجات فوق الصوتية الأساسية في النساء والتوليد — 2013',
+    'certs.t11': 'مستجدات صحة المرأة — المعهد القومي للتدريب، 2005',
+    'certs.t12': 'دعم الحياة — 2009',
+    'certs.t13': 'دورة تدريب على السونار — الجمعية المصرية لطب الأطفال، 2011',
+    'certs.t14': 'تنظيم الأسرة — مستشفى السلام التخصصي',
+    'certs.t15': 'الأمراض الجلدية التطبيقية — 2018',
+    'certs.t16': 'أخلاقيات الممارسة الصحية — 2022',
+    'certs.t17': 'دورة الموجات فوق الصوتية في العقم',
+    'certs.t18': 'سونار طوارئ التوليد — أكتوبر 2022',
+    'certs.t19': 'الموجات ثلاثية ورباعية الأبعاد في النساء والتوليد — 2022',
+    'certs.t20': 'الموجات فوق الصوتية، دوبلر الجنين — 2024',
+    'certs.t21': 'ورشة تجميل النساء — 2022',
+    'certs.t22': 'دبلوم العقم والحقن المجهري — 2022',
+    'certs.t23': 'دبلوم العقم والحقن المجهري — صورة ثانية للمستند',
+    'certs.t24': 'ورشة المناظير النسائية العامة — 2023',
+    'certs.t25': 'ورشة المناظير النسائية — جمعية الإسكندرية للمناظير، 2023',
+    'certs.t26': 'ورشة الموجات المتقدمة في النساء والتوليد — الإسماعيلية، 2025',
+    'certs.t27': 'الاجتماع السنوي الرابع للكلية الملكية — القاهرة، 2014',
+    'certs.t28': 'الاجتماع السنوي السابع للكلية الملكية — القاهرة، 2017',
+    'certs.t29': 'مؤتمر قسم النساء والتوليد، جامعة القاهرة — 2017',
+    'certs.t30': 'المؤتمر السنوي الخامس لجمعية أصدقاء الجنين — 2014',
+    'certs.t31': 'مؤتمر صحة المرأة — 2019',
+    'certs.t32': 'GYNA EGYPT 2019',
+    'certs.t33': 'مؤتمر مستشفيات جنة — 2021',
+    'certs.t34': 'ندوة ISUOG الدولية — القاهرة، 2022',
+    'certs.t35': 'MENA PAS Summit 2022',
+    'certs.t36': 'AACME — القاهرة، 2022',
+    'certs.t37': 'المؤتمر الثالث لتجميل النساء — 2022',
+    'certs.t38': 'المؤتمر العربي الأفريقي للسرطان — 2022',
+    'certs.t39': 'المؤتمر السنوي الثاني EIAUG — 2023',
+    'certs.t40': 'مؤتمر EFRE — 2023',
+    'certs.t41': 'اليوم العالمي للغدة الدرقية — 2023',
+    'certs.t42': 'FORCE 2024 — القاهرة',
+    'certs.t43': 'مؤتمر IAAUG الثالث — القاهرة، 2025',
+    'certs.t44': 'Adwia Go Masterclass — 2025',
+    'certs.t45': 'مؤتمر بطانة الرحم المهاجرة — 2025',
+    'certs.t46': 'الجمعية المصرية لآلام الحوض المزمنة لدى النساء',
   },
   en: {
     'nav.home': 'Home',
     'nav.about': 'About',
+    'nav.certificates': 'Certificates',
     'nav.services': 'Services',
     'nav.locations': 'Clinics',
     'nav.lap': 'Laparoscopy',
@@ -536,6 +596,64 @@ const translations = {
     'booking.whatsapp': 'Open WhatsApp',
     'booking.needService': 'Please choose a service to continue.',
     'booking.needBranch': 'Please choose a branch to continue.',
+    'certs.eyebrow': 'Certificates',
+    'certs.title': 'Qualifications<br><em>and certificates</em>',
+    'certs.intro': 'Graduation and fellowship certificates, training courses, and conferences. Open any certificate to view it full screen.',
+    'certs.all': 'All',
+    'certs.academic': 'Qualifications',
+    'certs.course': 'Courses',
+    'certs.conference': 'Conferences',
+    'certs.zoom': 'Zoom in',
+    'certs.zoomOut': 'Zoom out',
+    'certs.fullscreen': 'Full screen',
+    'certs.exitFullscreen': 'Exit full screen',
+    'certs.viewAll': 'View certificates',
+    'certs.t01': 'Bachelor of Medicine and Surgery — Faculty of Medicine, Cairo University',
+    'certs.t02': 'Bachelor grade record — Faculty of Medicine, Cairo University',
+    'certs.t03': 'Egyptian Fellowship in Obstetrics and Gynecology',
+    'certs.t04': 'Attendance certificate, obstetrics and gynecology laparoscopy course — El Shorouk General Hospital',
+    'certs.t05': 'Experience certificate — El Shorouk General Hospital',
+    'certs.t06': 'Certificate of appreciation — El Shorouk General Hospital',
+    'certs.t07': 'Communication skills — National Training Institute, 2009',
+    'certs.t08': 'Basic essentials in obstetrics and gynecology — National Training Institute, 2009',
+    'certs.t09': 'Intermediate course in obstetrics and gynecology — National Training Institute, 2010',
+    'certs.t10': 'Basic ultrasound in obstetrics and gynecology — 2013',
+    'certs.t11': 'Updates in women’s health — National Training Institute, 2005',
+    'certs.t12': 'Life support — 2009',
+    'certs.t13': 'Sonar training course — Egyptian Pediatric Association, 2011',
+    'certs.t14': 'Family planning course — El Salaam Specialized Hospital',
+    'certs.t15': 'Applied dermatology — 2018',
+    'certs.t16': 'Ethics for healthcare practice — 2022',
+    'certs.t17': 'Ultrasound course in infertility',
+    'certs.t18': 'Ultrasound course in sonography of obstetric emergencies — October 2022',
+    'certs.t19': '3D and 4D ultrasound in obstetrics and gynecology — 2022',
+    'certs.t20': 'Fetal Doppler ultrasound training — 2024',
+    'certs.t21': 'Aesthetic gynecology workshop — 2022',
+    'certs.t22': 'Infertility and IVF professional diploma — 2022',
+    'certs.t23': 'Infertility and IVF professional diploma — second photograph',
+    'certs.t24': 'General gynecological endoscopic workshop — 2023',
+    'certs.t25': 'Gynecological endoscopy workshop — Alexandria Endoscopy Association, 2023',
+    'certs.t26': 'Advanced ultrasound workshop in obstetrics and gynecology — Ismailia, 2025',
+    'certs.t27': 'RCOG fourth annual meeting — Cairo, 2014',
+    'certs.t28': 'RCOG seventh annual meeting — Cairo, 2017',
+    'certs.t29': 'Cairo University obstetrics and gynecology conference — 2017',
+    'certs.t30': 'SEHF fifth annual conference — 2014',
+    'certs.t31': 'Women’s health care conference — 2019',
+    'certs.t32': 'GYNA EGYPT 2019',
+    'certs.t33': 'Ganna Hospitals annual conference — 2021',
+    'certs.t34': 'ISUOG international symposium — Cairo, 2022',
+    'certs.t35': 'MENA PAS Summit 2022',
+    'certs.t36': 'AACME — Cairo, 2022',
+    'certs.t37': 'Third aesthetic gynecology conference — 2022',
+    'certs.t38': 'Arab African International Cancer Congress — 2022',
+    'certs.t39': 'EIAUG second annual conference — 2023',
+    'certs.t40': 'EFRE conference — 2023',
+    'certs.t41': 'World Thyroid Day — 2023',
+    'certs.t42': 'FORCE 2024 — Cairo',
+    'certs.t43': 'IAAUG third conference — Cairo, 2025',
+    'certs.t44': 'Adwia Go Masterclass — 2025',
+    'certs.t45': 'Endometriosis conference — 2025',
+    'certs.t46': 'Egyptian Society of Chronic Pelvic Pain for Women',
   }
 };
 
@@ -572,6 +690,10 @@ const pageMeta = {
     locations: {
       title: 'عيادات د. سمر نفادي | الشروق، مدينتي، بدر، والتجمع',
       desc: 'خمس عيادات للدكتورة سمر نفادي في الشروق ومدينتي وبدر والتجمع. الحجز يوميًا من الساعة 1 ظهرًا حتى 9 مساءً، ما عدا يوم الجمعة.'
+    },
+    certificates: {
+      title: 'شهادات د. سمر نفادي | المؤهلات والدورات',
+      desc: 'صور شهادات الأستاذة الدكتورة سمر أحمد نفادي: المؤهلات الأكاديمية، دورات التدريب، والمؤتمرات. يمكن فتح كل شهادة بملء الشاشة.'
     }
   },
   en: {
@@ -606,6 +728,10 @@ const pageMeta = {
     locations: {
       title: 'Clinics | Dr. Samar Nafady in El Shorouk, Madinaty, Badr and Tagamoa',
       desc: 'Five clinics for Dr. Samar Nafady in El Shorouk, Madinaty, Badr and New Cairo. Booking is available daily from 1:00 PM to 9:00 PM, except Friday.'
+    },
+    certificates: {
+      title: 'Certificates | Dr. Samar Ahmed Nafady',
+      desc: 'Photographs of certificates for Professor Dr. Samar Ahmed Nafady: academic qualifications, training courses, and conferences. Each certificate can be opened full screen.'
     }
   }
 };
@@ -1049,6 +1175,123 @@ function injectSchema() {
   document.head.appendChild(script);
 }
 
+function certAsset(src) {
+  if (!src || src.indexOf('../') === 0 || src.indexOf('http') === 0) return src;
+  return /\/en\//.test(location.pathname) ? '../' + src : src;
+}
+
+function initCertificates() {
+  const grid = document.querySelector('.cert-grid');
+  const viewer = document.querySelector('.cert-viewer');
+  if (!grid || !viewer) return;
+  const image = viewer.querySelector('.cert-stage img');
+  const stage = viewer.querySelector('.cert-stage');
+  const title = viewer.querySelector('.cert-viewer-title');
+  const count = viewer.querySelector('.cert-count');
+  const zoomBtn = viewer.querySelector('.cert-zoom');
+  const fullBtn = viewer.querySelector('.cert-full');
+  const cards = [...grid.querySelectorAll('.cert-card')];
+  document.querySelector('.cert-filters')?.setAttribute('aria-label', lang === 'ar' ? 'تصفية الشهادات' : 'Filter certificates');
+  viewer.querySelector('.cert-close')?.setAttribute('aria-label', lang === 'ar' ? 'إغلاق' : 'Close');
+  viewer.querySelector('.cert-prev')?.setAttribute('aria-label', lang === 'ar' ? 'السابق' : 'Previous');
+  viewer.querySelector('.cert-next')?.setAttribute('aria-label', lang === 'ar' ? 'التالي' : 'Next');
+  let visible = cards;
+  let index = 0;
+  let opener = null;
+  let touchX = null;
+
+  function labelFor(card) {
+    return card.querySelector('[data-i18n]')?.textContent.trim() || '';
+  }
+
+  function syncButtons() {
+    zoomBtn.textContent = viewer.classList.contains('zoomed') ? t('certs.zoomOut') : t('certs.zoom');
+    fullBtn.textContent = document.fullscreenElement ? t('certs.exitFullscreen') : t('certs.fullscreen');
+  }
+
+  function show(next) {
+    if (!visible.length) return;
+    index = (next + visible.length) % visible.length;
+    const card = visible[index];
+    const label = labelFor(card);
+    viewer.classList.remove('zoomed');
+    stage.scrollTop = 0;
+    stage.scrollLeft = 0;
+    image.src = certAsset(card.dataset.full);
+    image.alt = label;
+    title.textContent = label;
+    count.textContent = lang === 'ar' ? (index + 1) + ' من ' + visible.length : (index + 1) + ' of ' + visible.length;
+    syncButtons();
+  }
+
+  function open(card) {
+    visible = cards.filter((item) => !item.hidden);
+    opener = card;
+    viewer.hidden = false;
+    document.body.classList.add('modal-open');
+    show(visible.indexOf(card));
+    viewer.querySelector('.cert-close').focus();
+  }
+
+  function close() {
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    viewer.hidden = true;
+    document.body.classList.remove('modal-open');
+    image.removeAttribute('src');
+    if (opener) opener.focus();
+  }
+
+  cards.forEach((card) => {
+    const img = card.querySelector('img');
+    if (img) img.alt = labelFor(card);
+    card.addEventListener('click', () => open(card));
+  });
+
+  document.querySelectorAll('.cert-filter').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.cert-filter').forEach((item) => item.classList.toggle('active', item === btn));
+      const filter = btn.dataset.filter;
+      cards.forEach((card) => {
+        card.hidden = filter !== 'all' && card.dataset.group !== filter;
+      });
+    });
+  });
+
+  viewer.querySelector('.cert-close').addEventListener('click', close);
+  viewer.querySelector('.cert-prev').addEventListener('click', () => show(index - 1));
+  viewer.querySelector('.cert-next').addEventListener('click', () => show(index + 1));
+  zoomBtn.addEventListener('click', () => {
+    viewer.classList.toggle('zoomed');
+    syncButtons();
+  });
+  image.addEventListener('click', () => {
+    viewer.classList.toggle('zoomed');
+    syncButtons();
+  });
+  fullBtn.addEventListener('click', () => {
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    else viewer.requestFullscreen?.().catch(() => {});
+  });
+  document.addEventListener('fullscreenchange', syncButtons);
+  document.addEventListener('keydown', (event) => {
+    if (viewer.hidden) return;
+    if (event.key === 'Escape') close();
+    if (event.key === 'ArrowRight') show(index + 1);
+    if (event.key === 'ArrowLeft') show(index - 1);
+  });
+  stage.addEventListener('touchstart', (event) => {
+    touchX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  stage.addEventListener('touchend', (event) => {
+    if (touchX == null || viewer.classList.contains('zoomed')) return;
+    const delta = event.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(delta) < 50) return;
+    if (delta < 0) show(index + 1);
+    else show(index - 1);
+  }, { passive: true });
+}
+
 function init() {
   applyLanguage();
   renderClinics();
@@ -1105,6 +1348,7 @@ function init() {
     });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  initCertificates();
   const header = document.querySelector('.site-header');
   const onScroll = () => header?.classList.toggle('scrolled', window.scrollY > 20);
   onScroll();

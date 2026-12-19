@@ -27,6 +27,7 @@ const rootFiles = [
   'locations.html',
   'pregnancy-follow-up.html',
   'ivf-icsi.html',
+  'certificates.html',
   'robots.txt',
   'sitemap.xml',
   'google2a240f59b85b8a55.html',

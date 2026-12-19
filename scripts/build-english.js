@@ -14,7 +14,8 @@ const pages = [
   'laparoscopy.html',
   'locations.html',
   'pregnancy-follow-up.html',
-  'ivf-icsi.html'
+  'ivf-icsi.html',
+  'certificates.html'
 ];
 
 const footerExtra = `
@@ -138,7 +139,7 @@ function toEnglish(html, file) {
     /document\.documentElement\.classList\.add\('js'\);/,
     "document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr';\n    document.documentElement.classList.add('js');"
   );
-  out = out.replace(/(href|src|srcset)="((?:css|js|assets|favicon\.ico)[^"]*)"/g, '$1="../$2"');
+  out = out.replace(/(href|src|srcset|data-full)="((?:css|js|assets|favicon\.ico)[^"]*)"/g, '$1="../$2"');
   out = out.replace(/data-lang-toggle>EN/g, 'data-lang-toggle>عربي');
   return out;
 }
